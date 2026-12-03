@@ -3,7 +3,7 @@
 </p>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=2E6F40&center=true&vCenter=true&width=520&lines=Computer+Science+student+%40+UnB;Backend+%26+DevOps+%E2%80%A2+API+Management;Low-level+enthusiast+(C+%2F+RISC-V)" alt="Computer Science student at UnB — Backend & DevOps — Low-level enthusiast" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2E6F40&center=true&vCenter=true&width=520&lines=Computer+Science+student+%40+UnB;Backend+%26+DevOps+%E2%80%A2+API+Management;Low-level+enthusiast+(C+%2F+RISC-V)" alt="Computer Science student at UnB — Backend & DevOps — Low-level enthusiast" />
 </div>
 
 <hr />
@@ -45,12 +45,32 @@
 
 ### 🛠️ Stack
 
-* 💻 **Languages**: `C` ⧫ `C++` ⧫ `Java 21` ⧫ `Python` ⧫ `TypeScript` ⧫ `RISC-V Assembly`
-* ⚙️ **Backend**: `Spring Boot 3` ⧫ `Spring Security (JWT/RSA)` ⧫ `Prisma ORM` ⧫ `ONNX Runtime`
-* 🔐 **API & Identity**: `WSO2 API Manager` ⧫ `IAM`
-* 📦 **Infra & DevOps**: `Docker` ⧫ `Docker Compose` ⧫ `GitHub Actions` ⧫ `Oracle Cloud (OCI)` ⧫ `Linux / Bash`
-* 💾 **Databases**: `PostgreSQL` ⧫ `MySQL`
-* 🧰 **Tools**: `Git` ⧫ `Neovim`
+<table width="100%">
+  <tr>
+    <td width="22%"><b>💻 Languages</b></td>
+    <td><code>C</code> <code>C++</code> <code>Java 21</code> <code>Python</code> <code>TypeScript</code> <code>RISC-V Assembly</code></td>
+  </tr>
+  <tr>
+    <td><b>⚙️ Backend</b></td>
+    <td><code>Spring Boot 3</code> <code>Spring Security (JWT/RSA)</code> <code>Prisma ORM</code> <code>ONNX Runtime</code></td>
+  </tr>
+  <tr>
+    <td><b>🔐 API &amp; Identity</b></td>
+    <td><code>WSO2 API Manager</code> <code>IAM</code></td>
+  </tr>
+  <tr>
+    <td><b>📦 Infra &amp; DevOps</b></td>
+    <td><code>Docker</code> <code>Docker Compose</code> <code>GitHub Actions</code> <code>Oracle Cloud (OCI)</code> <code>Linux / Bash</code></td>
+  </tr>
+  <tr>
+    <td><b>💾 Databases</b></td>
+    <td><code>PostgreSQL</code> <code>MySQL</code></td>
+  </tr>
+  <tr>
+    <td><b>🧰 Tools</b></td>
+    <td><code>Git</code> <code>Neovim</code></td>
+  </tr>
+</table>
 
 <hr />
 
@@ -58,31 +78,23 @@
 
 <table width="100%">
   <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <strong>🌳 Urban Canopy AI</strong><br/>
-      <em>MLOps pipeline for tree detection &amp; canopy analysis</em><br/>
+      <sub>MLOps pipeline for tree detection &amp; canopy analysis</sub><br/><br/>
       <code>Python</code> <code>YOLOv8</code> <code>ONNX Runtime</code> <code>Streamlit</code> <code>Docker</code><br/><br/>
       <a href="https://github.com/ineblinavel/Projeto-IAA">View repo →</a>
     </td>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <strong>💹 Investment Aggregator</strong><br/>
-      <em>Portfolio management REST API</em><br/>
+      <sub>Portfolio management REST API</sub><br/><br/>
       <code>Java 21</code> <code>Spring Boot 3</code> <code>JWT/RSA</code> <code>MySQL</code> <code>Docker</code><br/><br/>
       <a href="https://github.com/ineblinavel/AgregadorDeInvestimentos">View repo →</a>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+    <td width="33%" valign="top">
       <strong>💻 RISC-V Simulator (RV32I)</strong><br/>
-      <em>Instruction set simulator in C++</em><br/>
+      <sub>Instruction set simulator in C++</sub><br/><br/>
       <code>C++</code> <code>RISC-V Assembly</code> <code>Makefile</code> <code>Differential testing (RARS)</code><br/><br/>
       <a href="https://github.com/ineblinavel/Simulador-RiscV">View repo →</a>
-    </td>
-    <td width="50%" valign="top">
-      <strong>👾 CHIP-8 Emulator</strong><br/>
-      <em>CHIP-8 interpreter written in C</em><br/>
-      <code>C</code> <code>Bitwise operations</code> <code>Makefile</code><br/><br/>
-      <a href="https://github.com/ineblinavel/Chip8Emulator">View repo →</a>
     </td>
   </tr>
 </table>
@@ -97,7 +109,7 @@
 <hr />
 
 <div align="center">
-  <a href="https://ineblinavel.github.io/Portifolio/"><img src="https://img.shields.io/badge/-Portfolio-%232E6F40?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://ineblinavel.github.io/Portfolio/"><img src="https://img.shields.io/badge/-Portfolio-%232E6F40?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/luan-ribeiro-2b3b52228/"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:luansantribeiro@gmail.com"><img src="https://img.shields.io/badge/-Email-%23333?style=for-the-badge&logo=gmail&logoColor=red" alt="Email" /></a>
 </div>
