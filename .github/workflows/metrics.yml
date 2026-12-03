@@ -15,7 +15,7 @@ jobs:
   metrics:
     runs-on: ubuntu-latest
     steps:
-      # Overview: profile header (commits, PRs, issues, contributed repos)
+      # Overview: profile header + activity (commits, PRs, issues)
       - uses: lowlighter/metrics@latest
         with:
           # Classic PAT with scopes: read:user, repo (repo is needed to count private repos)
@@ -23,7 +23,7 @@ jobs:
           filename: metrics.svg
           committer_branch: main
           config_timezone: America/Sao_Paulo
-          base: header
+          base: header, activity
 
       # Most used languages (school/tooling noise filtered out)
       - uses: lowlighter/metrics@latest
@@ -37,7 +37,6 @@ jobs:
           plugin_languages_sections: most-used
           plugin_languages_details: percentage
           plugin_languages_limit: 8
-          plugin_languages_threshold: 2%
           plugin_languages_ignored: >-
             html, css, makefile, dockerfile, shell, cmake, batchfile, powershell,
             jupyter notebook, tex, ruby, scss, procfile
