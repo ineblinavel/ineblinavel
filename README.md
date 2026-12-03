@@ -101,10 +101,22 @@
 
 <hr />
 
-<div align="center">
-  <h3>📊 GitHub Metrics</h3>
-  <img src="./metrics.svg" alt="GitHub activity, most used languages and contribution calendar" />
-</div>
+<h3 align="center">📊 GitHub Metrics</h3>
+
+<p align="center">
+  <img src="./metrics.svg" alt="GitHub overview: commits, pull requests, issues and contributed repositories" />
+</p>
+
+<table width="100%">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="./metrics.languages.svg" alt="Most used languages" />
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="./metrics.calendar.svg" alt="Contribution calendar and commit streaks" />
+    </td>
+  </tr>
+</table>
 
 <hr />
 
