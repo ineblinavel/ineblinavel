@@ -20,7 +20,7 @@
 <b>Uni:</b>     Computer Science @ UnB
 <b>Work:</b>    Tech Intern @ Heiliger
          (WSO2 Platinum Partner)
-<b>Status:</b>  Open to opportunities 🟢</pre>
+<b>Focus:</b>   Infra, Networks &amp; DevOps</pre>
     </td>
     <td width="45%" valign="top">
       <h3>🏅 Certifications</h3>
