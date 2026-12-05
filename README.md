@@ -20,8 +20,6 @@
 <b>Uni:</b>     Computer Science @ UnB
 <b>Work:</b>    Tech Intern @ Heiliger
          (WSO2 Platinum Partner)
-<b>Tutor:</b>   APC (Algoritmos e Prog.
-         de Computadores) @ UnB
 <b>Status:</b>  Open to opportunities 🟢</pre>
     </td>
     <td width="45%" valign="top">
@@ -60,7 +58,7 @@
   </tr>
   <tr>
     <td><b>📦 Infra &amp; DevOps</b></td>
-    <td><code>Docker</code> <code>Docker Compose</code> <code>GitHub Actions</code> <code>Oracle Cloud (OCI)</code> <code>Linux / Bash</code></td>
+    <td><code>Docker</code> <code>Docker Compose</code> <code>Kubernetes</code> <code>Nginx</code> <code>Rundeck</code> <code>GitHub Actions</code> <code>Oracle Cloud (OCI)</code> <code>Linux / Bash</code></td>
   </tr>
   <tr>
     <td><b>💾 Databases</b></td>
