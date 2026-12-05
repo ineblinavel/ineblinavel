@@ -19,7 +19,6 @@
 <b>Editor:</b>  Neovim
 <b>Uni:</b>     Computer Science @ UnB
 <b>Work:</b>    Tech Intern @ Heiliger
-         (WSO2 Platinum Partner)
 <b>Focus:</b>   Infra, Networks &amp; DevOps</pre>
     </td>
     <td width="45%" valign="top">
